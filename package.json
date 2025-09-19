@@ -2,6 +2,7 @@
     "name": "todo-list-monorepo",
     "version": "1.0.0",
     "description": "A full-stack Todo List application with Express.js backend and React frontend",
+    "author": "Maryam Alishahi",
     "private": true,
     "workspaces": [
         "backend",
